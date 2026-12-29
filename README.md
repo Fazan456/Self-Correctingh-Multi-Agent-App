@@ -1,1 +1,1 @@
-# Self-Correctingh-Multi-Agent-App
+# Self-Correcting-Multi-Agent-App
